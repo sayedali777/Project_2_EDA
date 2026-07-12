@@ -85,17 +85,17 @@ Based on these findings, India is recommended as the primary direct-import candi
 *Import value and weight grew in parallel over 5 years, confirming demand-driven growth. The 2025 divergence (rising weight, falling value) suggests softening prices.*
 
 ### 2. Monthly Seasonality Pattern
-![Seasonality Chart](./Presentation/images/seasonality_chart.png)
+![Seasonality Chart](./Scratch/seasonality_chart.png)
 
 *December and January are peak months (~9.7–9.8K KG average). September is the lowest (~6.8K KG). The ~44% spread confirms sweet biscuits are a year-round staple with modest seasonality.*
 
 ### 3. Top 10 Suppliers by Volume
-![Volume Chart](./Presentation/images/volume_chart.png)
+![Volume Chart](./Scratch/volume_chart.png)
 
 *Sultanate Oman leads at 3.87M KG, followed by UK (3.08M KG) and Saudi Arabia (2.49M KG). Supply is heavily concentrated among the top 4 countries.*
 
 ### 4. Cost per KG by Origin Country
-![Cost Chart](./Presentation/images/cost_chart.png)
+![Cost Chart](./Scratch/cost_chart.png)
 
 *A 4x price difference exists across the top 10 suppliers — from Bangladesh (0.54 BD/KG) to Malaysia (2.14 BD/KG). Three clear pricing tiers emerge, with Bahrain's largest suppliers falling in the mid-range.*
 
