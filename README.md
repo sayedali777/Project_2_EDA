@@ -29,8 +29,8 @@ Based on these findings, India is recommended as the primary direct-import candi
 | `Data/Bahrain_import_2025.csv` | Raw import data for 2025. |
 | `Data/Bahrain_import_clean.csv` | Cleaned and combined dataset (all 5 years, all commodities). |
 | `Data/sweet_biscuits_clean.csv` | Filtered dataset for sweet biscuits only (2,412 records). |
-| `Presentation/sweet_biscuits_presentation.pdf` | Presentation slides (PDF format). |
-| `README.md` | Project overview and executive summary (this file). |
+| `Presentation/EDA_presentation_Sayed Ali Mahmood` | Presentation slides (PDF format). |
+| `README.md` | Project overview and executive summary . |
 
 ---
 
@@ -80,7 +80,7 @@ Based on these findings, India is recommended as the primary direct-import candi
 ## Important Visualizations
 
 ### 1. Value vs Weight Trend (2021–2025)
-![Trend Chart](./Presentation/images/trend_chart.png)
+![Trend Chart](./Scratch/trend_chart.png)
 
 *Import value and weight grew in parallel over 5 years, confirming demand-driven growth. The 2025 divergence (rising weight, falling value) suggests softening prices.*
 
