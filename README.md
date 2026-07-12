@@ -1,27 +1,24 @@
-# Project_2_EDA
-# Project 2: Bahrain Sweet Biscuit Imports — Direct Import Feasibility Analysis
+# Project_2_EDA: Bahrain Sweet Biscuit Imports — Direct Import Feasibility Analysis
 
 ## Problem Statement
 
 A local business currently relies on costly third-party distributors to source sweet biscuits, inflating operational costs and limiting margins. The procurement team needs to analyze five years of Bahrain import data (2021–2025) to identify historical volume trends, seasonal fluctuations, and the most cost-effective countries of origin to build a direct-import strategy and reduce overall procurement costs.
 
----
 
 ## Executive Summary
 
 This project analyzes Bahrain's sweet biscuit import records from 2021 to 2025 to determine whether a direct-import strategy is feasible for a local business. Five separate yearly data files — each with different schemas, encoding issues, and formatting inconsistencies — were combined and cleaned into a unified dataset of over 1.6 million transaction records, then filtered to 2,412 sweet biscuit entries spanning 93 origin countries.
 
-Three core analyses were conducted to build the business case. First, a year-over-year trend analysis revealed that import value grew from approximately 6.0M to 7.0M BD while import weight grew from 3.8M to 4.4M KG. Both metrics moved in parallel, confirming genuine demand expansion rather than price inflation. In 2025, import weight continued rising while value dipped slightly, suggesting per-kilogram prices are softening. Second, a monthly seasonality analysis found that sweet biscuits are a year-round staple with a modest Q4-Q1 uplift (December and January peak at ~9.7–9.8K KG average, while September is the lowest at ~6.8K KG), indicating that logistics planning is straightforward without extreme seasonal swings. Third, a country-level cost comparison across the top 10 suppliers identified a clear three-tier pricing structure: low-cost suppliers (Bangladesh at 0.54 BD/KG, Iran at 0.75 BD/KG, India at 0.85 BD/KG), mid-range suppliers (Oman at 1.25 BD/KG, Saudi Arabia at 1.30 BD/KG, Turkey at 1.41 BD/KG, UAE at 1.52 BD/KG), and premium suppliers (Indonesia at 1.56 BD/KG, United Kingdom at 2.09 BD/KG, Malaysia at 2.14 BD/KG).
+Three core analyses were conducted to build the business case. First, a year-over-year trend analysis revealed that import value grew from approximately 6.0M to 7.0M BD while import weight grew from 3.8M to 4.4M KG. Both metrics moved in parallel, confirming genuine demand expansion rather than price inflation. In 2025, import weight continued rising while value dipped slightly, suggesting per-kilogram prices are softening. Second, a monthly seasonality analysis found that sweet biscuits are a year-round staple with a modest Q4-Q1 uplift (December and January peak at ~.7–9.8K KG average, while September is the lowest at ~6.8K KG), indicating that logistics planning is straightforward without extreme seasonal swings. Third, a country-level cost comparison across the top 10 suppliers identified a clear three-tier pricing structure: low-cost suppliers (Bangladesh at 0.54 BD/KG, Iran at 0.75 BD/KG, India at 0.85 BD/KG), mid-range suppliers (Oman at 1.25 BD/KG, Saudi Arabia at 1.30 BD/KG, Turkey at 1.41 BD/KG, UAE at 1.52 BD/KG), and premium suppliers (Indonesia at 1.56 BD/KG, United Kingdom at 2.09 BD/KG, Malaysia at 2.14 BD/KG).
 
-Based on these findings, India is recommended as the primary direct-import candidate. It offers competitive pricing (0.85 BD/KG) combined with proven high-volume supply capacity (1.47M KG over 5 years — Bahrain's 5th-largest supplier). Bangladesh is recommended as a secondary option worth exploring through a pilot order. However, price differences across tiers may reflect variations in product quality, brand positioning, or product mix, so product sampling and quality assessment should precede any sourcing decision.
+Based on these findings, India is recommended as the primary direct-import candidate. It offers competitive pricing (0.85 BD/KG) combined with proven high-volume supply capacity (1.47M KG over 5 years, Bahrain's 5th-largest supplier). Bangladesh is recommended as a secondary option worth exploring through a pilot order. However, price differences across tiers may reflect variations in product quality or brand positioning so product sampling and quality assessment should be done by the company before any sourcing decision.
 
----
 
 ## File Directory
 
 | File / Folder | Description |
 |:---|:---|
-| `Code/EDA_Report_Template.ipynb` | Main analysis notebook containing data collection, 
+| `Code/EDA_Report_Template.ipynb` | Main analysis notebook 
 | `Data/Bahrain_import_2021.csv` | Raw import data for 2021. |
 | `Data/Bahrain_import_2022.csv` | Raw import data for 2022. |
 | `Data/Bahrain_import_2023.csv` | Raw import data for 2023. |
@@ -32,7 +29,6 @@ Based on these findings, India is recommended as the primary direct-import candi
 | `Presentation/EDA_presentation_Sayed Ali Mahmood` | Presentation slides (PDF format). |
 | `README.md` | Project overview and executive summary . |
 
----
 
 ## Data & Data Dictionary
 
@@ -55,7 +51,6 @@ Based on these findings, India is recommended as the primary direct-import candi
 | UM | str | Original | Unit of measure for Import Quantity (L, KG, T, NO, SQM, CUM, G, MTR). |
 | Date | datetime64 | Engineered | Combined Year and Month into a datetime column (set to 1st of each month) for time-series analysis. |
 
----
 
 ## Conclusions & Recommendations
 
@@ -72,10 +67,9 @@ Based on these findings, India is recommended as the primary direct-import candi
 - **Source from India:** Competitive pricing (0.85 BD/KG) with proven supply reliability (1.47M KG over 5 years).
 - **Test Bangladesh:** Lowest cost at 0.54 BD/KG — run a pilot order to assess quality and delivery consistency.
 - **Time it right:** Plan bulk shipments for October-November ahead of the December-January peak. Negotiate contracts in September when demand is lowest.
-- **Transition gradually:** Start small alongside current suppliers. Scale up once quality and logistics are confirmed.
-- **Quality assessment required:** Price differences across tiers may reflect product quality, brand positioning, or product mix variations. Product sampling should precede any sourcing decision.
+- **Test first before replacing supplier:** Start small alongside current suppliers. Scale up once quality and logistics are confirmed.
+- **Quality assessment required:** Price differences across tiers may reflect product quality or  brand positioning. Check before taking any decision 
 
----
 
 ## Important Visualizations
 
@@ -87,7 +81,7 @@ Based on these findings, India is recommended as the primary direct-import candi
 ### 2. Monthly Seasonality Pattern
 ![Seasonality Chart](./Scratch/seasonality_chart.png)
 
-*December and January are peak months (~9.7–9.8K KG average). September is the lowest (~6.8K KG). The ~44% spread confirms sweet biscuits are a year-round staple with modest seasonality.*
+*December and January are peak months (9.7–9.8K KG average). September is the lowest (~6.8K KG).*
 
 ### 3. Top 10 Suppliers by Volume
 ![Volume Chart](./Scratch/volume_chart.png)
@@ -99,7 +93,6 @@ Based on these findings, India is recommended as the primary direct-import candi
 
 *A 4x price difference exists across the top 10 suppliers — from Bangladesh (0.54 BD/KG) to Malaysia (2.14 BD/KG). Three clear pricing tiers emerge, with Bahrain's largest suppliers falling in the mid-range.*
 
----
 
 ## Limitations & Areas for Further Research
 
@@ -109,11 +102,7 @@ Based on these findings, India is recommended as the primary direct-import candi
 
 - **No consumer preference data:** This dataset captures supply-side data only. Understanding whether Bahraini consumers prefer specific brands, origins, or product types would inform whether switching suppliers could affect sales.
 
-- **Supplier reliability unknown:** Import volume data shows what was shipped, not delivery consistency, lead times, defect rates, or minimum order requirements. Direct engagement with potential suppliers is needed to assess operational reliability.
 
-- **Single commodity focus:** This analysis examined only sweet biscuits. A broader procurement review might identify additional product categories where direct import yields even greater savings.
-
----
 
 ## Sources
 
