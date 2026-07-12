@@ -120,4 +120,8 @@ Based on these findings, India is recommended as the primary direct-import candi
 - Bahrain Open Data Portal — https://www.data.gov.bh — Primary data source
 - Bahrain Customs Affairs — https://www.customs.gov.bh — Source authority for trade data
 - HS Code Reference — https://www.foreign-trade.com/reference/hscode.htm — Commodity classification reference
-
+Source 2025: https://www.data.gov.bh/explore/dataset/import-1-2025/table/?disjunctive.month&sort=-n
+Source 2024: https://www.data.gov.bh/explore/dataset/import-2024/table/?disjunctive.month&sort=-n
+Source 2023: https://www.data.gov.bh/explore/dataset/01-import-non-oil-classified-by-commodity-and-country-for-2023/table/?disjunctive.month&disjunctive.country_name
+Source 2022: https://www.data.gov.bh/explore/dataset/04-import-2022/table/
+Source 2021: https://www.data.gov.bh/explore/dataset/05-import-2021/table/?sort=-n
