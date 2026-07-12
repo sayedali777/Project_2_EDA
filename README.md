@@ -7,9 +7,9 @@ A local business currently relies on costly third-party distributors to source s
 
 ## Executive Summary
 
-This project analyzes Bahrain's sweet biscuit import records from 2021 to 2025 to determine whether a direct-import strategy is feasible for a local business. Five separate yearly data files — each with different schemas, encoding issues, and formatting inconsistencies — were combined and cleaned into a unified dataset of over 1.6 million transaction records, then filtered to 2,412 sweet biscuit entries spanning 93 origin countries.
+This project analyzes Bahrain's sweet biscuit import records from 2021 to 2025 to determine whether a direct-import strategy is feasible for a local business. Five separate yearly data files. Each file contained different schemas, encoding issues, and formatting inconsistencies, They were combined and cleaned into a unified dataset of over 1.6 million transaction records, then filtered to 2,412 sweet biscuit entries spanning 93 origin countries.
 
-Three core analyses were conducted to build the business case. First, a year-over-year trend analysis revealed that import value grew from approximately 6.0M to 7.0M BD while import weight grew from 3.8M to 4.4M KG. Both metrics moved in parallel, confirming genuine demand expansion rather than price inflation. In 2025, import weight continued rising while value dipped slightly, suggesting per-kilogram prices are softening. Second, a monthly seasonality analysis found that sweet biscuits are a year-round staple with a modest Q4-Q1 uplift (December and January peak at ~.7–9.8K KG average, while September is the lowest at ~6.8K KG), indicating that logistics planning is straightforward without extreme seasonal swings. Third, a country-level cost comparison across the top 10 suppliers identified a clear three-tier pricing structure: low-cost suppliers (Bangladesh at 0.54 BD/KG, Iran at 0.75 BD/KG, India at 0.85 BD/KG), mid-range suppliers (Oman at 1.25 BD/KG, Saudi Arabia at 1.30 BD/KG, Turkey at 1.41 BD/KG, UAE at 1.52 BD/KG), and premium suppliers (Indonesia at 1.56 BD/KG, United Kingdom at 2.09 BD/KG, Malaysia at 2.14 BD/KG).
+Three core analyses were conducted to build the business case. First, a year-over-year trend analysis revealed that import value grew from approximately 6.0M to 7.0M BD while import weight grew from 3.8M to 4.4M KG. Both metrics moved in parallel, confirming genuine demand expansion rather than price inflation. In 2025, import weight continued rising while value dropped slightly, suggesting per-kilogram prices are softening. Second, a monthly seasonality analysis found that sweet biscuits are a year-round staple with a modest Q4-Q1 uplift (December and January peak at 7–9.8K KG average, while September is the lowest at 6.8K KG which indicates  that logistics planning is straightforward without extreme seasonal swings. Third, a country-level cost comparison across the top 10 suppliers identified a clear three-tier pricing structure: low-cost suppliers (Bangladesh at 0.54 BD/KG, Iran at 0.75 BD/KG, India at 0.85 BD/KG), mid-range suppliers (Oman at 1.25 BD/KG, Saudi Arabia at 1.30 BD/KG, Turkey at 1.41 BD/KG, UAE at 1.52 BD/KG), and premium suppliers (Indonesia at 1.56 BD/KG, United Kingdom at 2.09 BD/KG, Malaysia at 2.14 BD/KG).
 
 Based on these findings, India is recommended as the primary direct-import candidate. It offers competitive pricing (0.85 BD/KG) combined with proven high-volume supply capacity (1.47M KG over 5 years, Bahrain's 5th-largest supplier). Bangladesh is recommended as a secondary option worth exploring through a pilot order. However, price differences across tiers may reflect variations in product quality or brand positioning so product sampling and quality assessment should be done by the company before any sourcing decision.
 
@@ -19,11 +19,11 @@ Based on these findings, India is recommended as the primary direct-import candi
 | File / Folder | Description |
 |:---|:---|
 | `Code/EDA_Report_Template.ipynb` | Main analysis notebook 
-| `Data/Bahrain_import_2021.csv` | Raw import data for 2021. |
-| `Data/Bahrain_import_2022.csv` | Raw import data for 2022. |
-| `Data/Bahrain_import_2023.csv` | Raw import data for 2023. |
-| `Data/Bahrain_import_2024.csv` | Raw import data for 2024. |
-| `Data/Bahrain_import_2025.csv` | Raw import data for 2025. |
+| `Data/Bahrain_import_2021.csv` | Raw import data for 2021 |
+| `Data/Bahrain_import_2022.csv` | Raw import data for 2022 |
+| `Data/Bahrain_import_2023.csv` | Raw import data for 2023 |
+| `Data/Bahrain_import_2024.csv` | Raw import data for 2024 |
+| `Data/Bahrain_import_2025.csv` | Raw import data for 2025 |
 | `Data/Bahrain_import_clean.csv` | Cleaned and combined dataset (all 5 years, all commodities). |
 | `Data/sweet_biscuits_clean.csv` | Filtered dataset for sweet biscuits only (2,412 records). |
 | `Presentation/EDA_presentation_Sayed Ali Mahmood` | Presentation slides (PDF format). |
@@ -32,7 +32,7 @@ Based on these findings, India is recommended as the primary direct-import candi
 
 ## Data & Data Dictionary
 
-**Source:** Bahrain Open Data Portal (https://www.data.gov.bh) — monthly transaction-level import records published by Bahrain Customs Affairs, covering 2021–2025.
+**Source:** Bahrain Open Data Portal (https://www.data.gov.bh) (check the source section at the end for full sources links). it includes monthly transaction-level import records published by Bahrain Customs Affairs, covering 2021–2025.
 
 **Scope:** 1.6 million total import records across all commodity categories. Filtered to 2,412 sweet biscuit transactions from 93 origin countries for the focused analysis.
 
@@ -96,12 +96,11 @@ Based on these findings, India is recommended as the primary direct-import candi
 
 ## Limitations & Areas for Further Research
 
-- **Product granularity:** The HS code "sweet biscuits" covers a broad range — from plain crackers to premium butter cookies. Sub-category analysis at a more granular HS code level would strengthen cost comparisons across countries.
+- **Product level of detail:** "Sweet biscuits" covers everything from plain crackers to premium cookies. A deeper breakdown by sub-category would make country cost comparisons more accurate.
 
-- **Landed cost not captured:** Declared import values do not include freight, insurance, customs duties, or warehousing, which vary significantly by origin country and distance. A full landed-cost analysis is needed before finalizing a sourcing decision.
+- **Landed cost not captured:** This data only shows declared import values. Actual costs include shipping, insurance, customs duties, and warehousing which differ by country is hidden.
 
-- **No consumer preference data:** This dataset captures supply-side data only. Understanding whether Bahraini consumers prefer specific brands, origins, or product types would inform whether switching suppliers could affect sales.
-
+- **No consumer preference data:** This dataset shows what was imported, not what consumers prefer. Understanding brand and origin preferences would help predict whether switching suppliers affects sales.
 
 
 ## Sources
