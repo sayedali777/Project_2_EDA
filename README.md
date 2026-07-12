@@ -21,9 +21,7 @@ Based on these findings, India is recommended as the primary direct-import candi
 
 | File / Folder | Description |
 |:---|:---|
-| `Code/EDA_Report_Template.ipynb` | Main analysis notebook containing data collection, cleaning, EDA, and conclusions. |
-| `Code/01_Data_Collection.ipynb` | Initial data loading and exploration notebook. |
-| `Code/02_Data_Cleaning.ipynb` | Early cleaning exploration (work consolidated into main template). |
+| `Code/EDA_Report_Template.ipynb` | Main analysis notebook containing data collection, 
 | `Data/Bahrain_import_2021.csv` | Raw import data for 2021. |
 | `Data/Bahrain_import_2022.csv` | Raw import data for 2022. |
 | `Data/Bahrain_import_2023.csv` | Raw import data for 2023. |
